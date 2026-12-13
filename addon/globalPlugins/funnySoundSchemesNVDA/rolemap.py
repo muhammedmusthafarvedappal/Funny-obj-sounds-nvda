@@ -1,0 +1,88 @@
+# -*- coding: UTF-8 -*-
+# Funny Sound Schemes NVDA - control role to comedy sound mapping.
+# Copyright (C) 2026 Muhammed Musthafa RV Edappal
+# This file is covered by the GNU General Public License version 2.
+# Keys are names of NVDA's controlTypes.Role members; values are sound file names (without .wav).
+# This module has no NVDA dependencies so the sound generator can share it.
+
+ROLE_SOUNDS = {
+	"BUTTON": "boing",
+	"TOGGLEBUTTON": "double_boing",
+	"SWITCH": "double_boing",
+	"SPLITBUTTON": "boing_down",
+	"MENUBUTTON": "boing_down",
+	"DROPDOWNBUTTON": "boing_down",
+	"DROPDOWNBUTTONGRID": "boing_down",
+	"LINK": "slide_whistle_up",
+	"EDITABLETEXT": "quack",
+	"RICHEDIT": "quack",
+	"EDITBAR": "quack",
+	"TERMINAL": "quack",
+	"DATEEDITOR": "quack",
+	"HOTKEYFIELD": "quack",
+	"IPADDRESS": "quack",
+	"PASSWORDEDIT": "sneaky_shh",
+	"DOCUMENT": "bonk",
+	"ARTICLE": "bonk",
+	"CHECKBOX": "squeaky_toy",
+	"CHECKMENUITEM": "squeaky_toy",
+	"RADIOBUTTON": "kazoo",
+	"RADIOMENUITEM": "kazoo",
+	"COMBOBOX": "spring_wobble",
+	"DROPLIST": "spring_wobble",
+	"LIST": "bubbles",
+	"LISTITEM": "bubble_pop",
+	"DATAITEM": "bubble_pop",
+	"DATAGRID": "bubbles",
+	"MENUBAR": "cuckoo",
+	"MENU": "cuckoo",
+	"POPUPMENU": "cuckoo",
+	"TEAROFFMENU": "cuckoo",
+	"MENUITEM": "coo",
+	"TAB": "honk",
+	"TABCONTROL": "honk",
+	"TOOLBAR": "double_honk",
+	"DIALOG": "sad_trombone",
+	"ALERT": "sad_trombone",
+	"OPTIONPANE": "sad_trombone",
+	"WINDOW": "whoosh",
+	"FRAME": "whoosh",
+	"PANE": "whoosh",
+	"APPLICATION": "whoosh",
+	"PANEL": "whoosh",
+	"PROPERTYPAGE": "whoosh",
+	"INTERNALFRAME": "whoosh",
+	"DESKTOPPANE": "whoosh",
+	"HEADING": "ta_da",
+	"SLIDER": "slide_whistle_up_down",
+	"SCROLLBAR": "slide_whistle_up_down",
+	"SPINBUTTON": "slide_whistle_up_down",
+	"PROGRESSBAR": "slide_whistle_up_down",
+	"TREEVIEW": "bloop",
+	"TREEVIEWITEM": "bloop",
+	"TABLE": "tiptoe",
+	"TABLECELL": "tiptoe",
+	"TABLEROW": "tiptoe",
+	"TABLECOLUMN": "tiptoe",
+	"TABLECOLUMNHEADER": "tiptoe",
+	"TABLEROWHEADER": "tiptoe",
+	"GRAPHIC": "camera_pop",
+	"IMAGEMAP": "camera_pop",
+	"ICON": "camera_pop",
+	"DESKTOPICON": "camera_pop",
+	"STATUSBAR": "raspberry",
+	"TOOLTIP": "sparkle_squeak",
+	"HELPBALLOON": "sparkle_squeak",
+	"GROUPING": "rubber_band",
+	"SECTION": "rubber_band",
+	"LANDMARK": "rubber_band",
+	"REGION": "rubber_band",
+	"FORM": "rubber_band",
+}
+
+# Used for every other role (static text, labels, paragraphs, unknown objects...).
+DEFAULT_SOUND = "pop"
+
+
+def allSoundNames():
+	return sorted(set(ROLE_SOUNDS.values()) | {DEFAULT_SOUND})

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" type="text/css" href="../style.css" media="screen">
+<title>Funny Sound Schemes NVDA 1.0.0</title>
+</head>
+<body>
+<h1>Funny Sound Schemes NVDA</h1>
+<ul>
+<li>Author: Muhammed Musthafa RV Edappal</li>
+<li>Homepage: <a href="https://github.com/muhammedmusthafarvedappal">https://github.com/muhammedmusthafarvedappal</a></li>
+<li>NVDA compatibility: 2023.1 to 2026.1</li>
+</ul>
+<p>Funny Sound Schemes NVDA plays cartoon-style comedy sounds as you move through objects.
+Whenever the keyboard focus (Tab, arrow keys, Alt+Tab and so on) or the NVDA navigator object (object navigation)
+lands on a control, a sound for that type of control plays. NVDA still speaks everything as usual.
+It works immediately after installation (once NVDA restarts). There is no settings panel and no typing sounds.</p>
+<h2>The comedy scheme</h2>
+<table>
+<thead>
+<tr>
+<th>Control</th>
+<th>Sound</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Button</td>
+<td>Boing</td>
+</tr>
+<tr>
+<td>Toggle button, switch</td>
+<td>Double boing</td>
+</tr>
+<tr>
+<td>Split, menu and drop-down buttons</td>
+<td>Falling boing</td>
+</tr>
+<tr>
+<td>Link</td>
+<td>Slide whistle going up</td>
+</tr>
+<tr>
+<td>Edit field, terminal</td>
+<td>Duck quack</td>
+</tr>
+<tr>
+<td>Password field</td>
+<td>Sneaky "shh" and tiptoes</td>
+</tr>
+<tr>
+<td>Document, article</td>
+<td>Cartoon bonk</td>
+</tr>
+<tr>
+<td>Check box</td>
+<td>Squeaky toy</td>
+</tr>
+<tr>
+<td>Radio button</td>
+<td>Kazoo</td>
+</tr>
+<tr>
+<td>Combo box</td>
+<td>Spring wobble</td>
+</tr>
+<tr>
+<td>List</td>
+<td>Bubbles</td>
+</tr>
+<tr>
+<td>List item</td>
+<td>Bubble pop</td>
+</tr>
+<tr>
+<td>Menu bar, menu</td>
+<td>Cuckoo clock</td>
+</tr>
+<tr>
+<td>Menu item</td>
+<td>"Coo"</td>
+</tr>
+<tr>
+<td>Tab</td>
+<td>Clown horn honk</td>
+</tr>
+<tr>
+<td>Toolbar</td>
+<td>Double honk</td>
+</tr>
+<tr>
+<td>Dialog, alert</td>
+<td>Sad trombone</td>
+</tr>
+<tr>
+<td>Window, pane</td>
+<td>Whoosh</td>
+</tr>
+<tr>
+<td>Heading</td>
+<td>Kazoo "ta-da"</td>
+</tr>
+<tr>
+<td>Slider, scroll bar, spin button, progress bar</td>
+<td>Slide whistle up and down</td>
+</tr>
+<tr>
+<td>Tree view item</td>
+<td>Bloop</td>
+</tr>
+<tr>
+<td>Table, table cell</td>
+<td>Tiptoe</td>
+</tr>
+<tr>
+<td>Graphic, icon</td>
+<td>Camera pop</td>
+</tr>
+<tr>
+<td>Status bar</td>
+<td>Raspberry</td>
+</tr>
+<tr>
+<td>Tooltip</td>
+<td>Sparkle squeak</td>
+</tr>
+<tr>
+<td>Grouping, section, landmark</td>
+<td>Rubber band twang</td>
+</tr>
+<tr>
+<td>Anything else (text, labels...)</td>
+<td>Pop</td>
+</tr>
+</tbody>
+</table>
+<p>The sounds are WAV files in <code>globalPlugins/funnySoundSchemesNVDA/sounds</code> and can be replaced with your own WAV files of the same names.
+The mapping is in <code>rolemap.py</code>.</p>
+<h2>Building from source</h2>
+<ol>
+<li>Install Python 3.13, SCons and Markdown: <code>pip install scons markdown</code></li>
+<li>Optionally regenerate the sounds: <code>pip install numpy scipy</code>, then <code>python tools/generateSounds.py</code></li>
+<li>Run <code>scons</code> in the source folder. The package <code>funnySoundSchemesNVDA-1.0.0.nvda-addon</code> is created.</li>
+</ol>
+<h2>Changes</h2>
+<h3>1.0.0</h3>
+<ul>
+<li>Initial release.</li>
+</ul>
+</body>
+</html>
